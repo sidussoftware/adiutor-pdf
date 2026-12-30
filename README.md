@@ -3,6 +3,8 @@
 A small, fully offline desktop app for PDF page operations: merge several PDFs, reorder and delete pages, and save
 the result as one file or split it into pieces. Original files are never overwritten. English and Italian UI.
 
+![Main window with three PDFs open: document list on the left, page thumbnails on the right](docs/images/screenshot-light.png)
+
 ## Download
 
 Get the package for your system from the [Releases](../../releases) page:
@@ -73,6 +75,8 @@ remembered between launches in `settings.toml` in the per-user config folder:
 - Linux: `$XDG_CONFIG_HOME/adiutor-pdf/settings.toml`, or `~/.config/adiutor-pdf/settings.toml`
 
 If the file is unreadable it is ignored, and the app starts with defaults and keeps a copy as `settings.toml.bak` before the next save.
+
+![The same window in the dark theme](docs/images/screenshot-dark.png)
 
 ### Page numbers
 
