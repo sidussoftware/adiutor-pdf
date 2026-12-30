@@ -14,8 +14,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # The one CI run for each push to main (ci.yml skips main), so two macOS jobs never wait for the
-  # same runners. Release builds start only after the full CI matrix passes.
+  # The one CI run for each push to main (ci.yml itself runs only on PRs).
+  # Release builds start only after the full CI matrix passes.
   ci:
     uses: ./.github/workflows/ci.yml
 
