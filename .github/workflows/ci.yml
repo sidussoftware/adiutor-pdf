@@ -1,10 +1,9 @@
 name: CI
 
 on:
-  # Pushes to main are covered by release.yml, which calls this workflow on every push to main.
-  push:
-    branches-ignore: [main]
+  # Not on branch pushes: with a PR open, each commit would run twice and wait for two macOS runners.
   pull_request:
+  # release.yml calls this workflow on every push to main.
   workflow_call:
 
 permissions:
